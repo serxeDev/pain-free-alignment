@@ -1,0 +1,25 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "../script.js";
+@source "../style.css";
+
+@theme {
+  --font-sans: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Marcellus", Georgia, serif;
+  --color-gold-300: #ecd08a;
+  --color-gold-400: #dfb654;
+  --color-gold-500: #c5962f;
+  --color-gold-700: #85600f;
+}
+
+@layer components {
+  .section { @apply py-20 lg:py-28; }
+  .h2 { @apply text-balance font-display text-4xl leading-tight sm:text-5xl; }
+  .link { @apply font-medium text-emerald-800 underline decoration-gold-500 decoration-2 underline-offset-4 hover:text-emerald-950; }
+  .btn { @apply inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-2.5 font-semibold transition-colors; }
+  .btn-lg { @apply px-6 py-3.5; }
+  .btn-emerald { @apply bg-emerald-800 text-white hover:bg-emerald-950; }
+  .btn-gold { @apply bg-gold-400 text-emerald-950 hover:bg-gold-300; }
+  .btn-ghost { @apply border border-white/50 text-white hover:bg-white hover:text-emerald-950; }
+  .btn-outline { @apply border border-emerald-800 text-emerald-900 hover:bg-emerald-800 hover:text-white; }
+}
